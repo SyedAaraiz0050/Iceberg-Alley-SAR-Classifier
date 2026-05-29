@@ -1,0 +1,10 @@
+# Inference-only requirements for the Gradio demo (app/app.py).
+# Pin to tested versions; CPU torch is enough for Hugging Face Spaces.
+# For local GPU use, replace torch/torchvision lines with the cu128 index URL.
+gradio==6.15.2
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.4.4
+Pillow==12.2.0
+matplotlib==3.10.9
+scikit-learn==1.6.1

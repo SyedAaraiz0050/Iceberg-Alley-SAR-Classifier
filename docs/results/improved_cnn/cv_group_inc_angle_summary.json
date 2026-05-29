@@ -1,0 +1,58 @@
+{
+  "model": "improved_cnn",
+  "folds": 5,
+  "epochs": 40,
+  "batch_size": 32,
+  "lr": 0.001,
+  "seed": 42,
+  "splitter": "group_inc_angle",
+  "grouping": "raw inc_angle; invalid/missing values as '__missing__'",
+  "timestamp_utc": "20260529T175820Z",
+  "fold_metrics": [
+    {
+      "accuracy": 0.8442367601246106,
+      "log_loss": 0.3474745564451878,
+      "roc_auc": 0.9188100961538461,
+      "fold": 1,
+      "best_epoch": 22
+    },
+    {
+      "accuracy": 0.9003115264797508,
+      "log_loss": 0.21097156796256666,
+      "roc_auc": 0.9768160137618266,
+      "fold": 2,
+      "best_epoch": 23
+    },
+    {
+      "accuracy": 0.8878504672897196,
+      "log_loss": 0.2803578746866047,
+      "roc_auc": 0.9504238276693366,
+      "fold": 3,
+      "best_epoch": 22
+    },
+    {
+      "accuracy": 0.897196261682243,
+      "log_loss": 0.27271830488900406,
+      "roc_auc": 0.956239807408558,
+      "fold": 4,
+      "best_epoch": 30
+    },
+    {
+      "accuracy": 0.925,
+      "log_loss": 0.1938435767761348,
+      "roc_auc": 0.9798193734015345,
+      "fold": 5,
+      "best_epoch": 35
+    }
+  ],
+  "mean": {
+    "accuracy": 0.8909190031152647,
+    "log_loss": 0.2610731761518996,
+    "roc_auc": 0.9564218236790204
+  },
+  "std": {
+    "accuracy": 0.029486376268022443,
+    "log_loss": 0.0612427491888772,
+    "roc_auc": 0.02456633598867562
+  }
+}

@@ -1,0 +1,53 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Data files — never commit raw Kaggle data
+data/
+Data/
+
+# Trained model weights — globally ignored
+# app/model.pt is the only deployed copy and is explicitly unblocked below
+models/
+*.pt
+*.pth
+*.ckpt
+!app/model.pt
+
+# Secrets and credentials
+.env
+kaggle.json
+*.key
+
+# Internal planning and context documents — not for public repo
+CLAUDE.md
+AGENTS.md
+PROJECT_BRIEF.md
+docs/EXPERIMENTS.md
+docs/MODEL_NOTES.md
+MD files/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# uv package manager
+uv.lock
+.uv/
+
+# Distribution / build
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,19 @@
+{
+  "model_name": "improved_cnn",
+  "model_path": "models\\improved_cnn.pt",
+  "model_class": "ImprovedIcebergCNN",
+  "mode": "image_only",
+  "best_epoch": 22,
+  "checkpoint_timestamp_utc": "20260529T174414Z",
+  "evaluated_at_utc": "20260529T174522Z",
+  "validation_accuracy": 0.9003115264797508,
+  "validation_log_loss": 0.24061950382731095,
+  "validation_roc_auc": 0.9645111024542267,
+  "validation_class_balance": {
+    "total": 321,
+    "ships": 170,
+    "icebergs": 151,
+    "ship_fraction": 0.5295950155763239,
+    "iceberg_fraction": 0.470404984423676
+  }
+}
