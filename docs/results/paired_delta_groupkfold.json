@@ -1,0 +1,66 @@
+{
+  "precondition": {
+    "pairing_valid": true,
+    "reason": "Both runs used GroupKFold grouped by raw inc_angle with the same record order, folds=5, seed=42, and grouping rule. GroupKFold is deterministic and has no shuffle/random_state. Per-record fold IDs were not persisted, but per-fold metrics were persisted and the protocol fields match.",
+    "image_only_summary": "docs/results/improved_cnn/cv_group_inc_angle_summary.json",
+    "image_plus_angle_summary": "docs/results/image_plus_angle/cv_group_inc_angle_summary.json"
+  },
+  "n_folds": 5,
+  "t_critical_95_ci_df4": 2.776,
+  "note": "n=5 folds is low statistical power; interpret confidence intervals before any p-value.",
+  "delta_definition": {
+    "accuracy": "accuracy_image_plus_angle - accuracy_image_only",
+    "log_loss": "log_loss_image_only - log_loss_image_plus_angle",
+    "roc_auc": "roc_auc_image_plus_angle - roc_auc_image_only"
+  },
+  "metrics": {
+    "accuracy": {
+      "deltas": [
+        0.009345794392523366,
+        0.01869158878504673,
+        0.0031152647975077885,
+        -0.0031152647975077885,
+        0.015625
+      ],
+      "mean_delta": 0.00873247663551402,
+      "std_delta": 0.008930131545850782,
+      "ci_95": [
+        -0.0023539685981412706,
+        0.01981892186916931
+      ],
+      "verdict": "angle benefit is not distinguishable from fold noise under grouped CV"
+    },
+    "log_loss": {
+      "deltas": [
+        0.01258153285425545,
+        0.018465662560943535,
+        0.025938466260839954,
+        -0.0045426303562877135,
+        0.007122290174335577
+      ],
+      "mean_delta": 0.01191306429881736,
+      "std_delta": 0.011552453177621989,
+      "ci_95": [
+        -0.0024289013049906983,
+        0.026255029902625418
+      ],
+      "verdict": "angle benefit is not distinguishable from fold noise under grouped CV"
+    },
+    "roc_auc": {
+      "deltas": [
+        0.0028846153846153744,
+        0.0029322073657047643,
+        0.010537366824792005,
+        -0.001863788149413681,
+        -0.0019181585677748858
+      ],
+      "mean_delta": 0.002514448571584715,
+      "std_delta": 0.005086642458788044,
+      "ci_95": [
+        -0.003800439708951441,
+        0.00882933685212087
+      ],
+      "verdict": "angle benefit is not distinguishable from fold noise under grouped CV"
+    }
+  }
+}
